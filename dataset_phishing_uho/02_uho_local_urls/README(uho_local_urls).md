@@ -11,7 +11,7 @@ Berisi dataset khusus domain **Universitas Halu Oleo (UHO)** yang digunakan untu
 
 ### 2. `uho_urls_dataset.csv`
 * **Jumlah Data:** 400 baris data berfitur ekstraksi leksikal yang terdiri atas 200 URL resmi UHO (`label = 0`) dan 200 variasi simulasi URL phishing yang meniru portal kampus (`label = 1`).
-* **Pola Simulasi Phishing (`label = 1`):** Dirancang merepresentasikan teknik serangan yang menyasar sivitas akademika UHO, meliputi:
+* **Pola Simulasi Phishing (`label = 1`):** Dirancang merepresentasikan teknik serangan yang menyasar civitas akademika UHO, meliputi:
   * *Typosquatting* domain (contoh: `uh0.ac.id`, `uho-ac.id`, `uhoo.ac.id`).
   * Peniruan nama portal dengan TLD komersial (contoh: `siakad-uho.com`, `verifikasi-ukt-uho.xyz`).
   * Pengaburan URL menggunakan simbol `@` atau subdomain bertingkat (contoh: `siakad.uho.ac.id@auth-server-login.com`).
