@@ -1,0 +1,6 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+dataset_phishing_uho/01_raw_public_dataset/*.csv
